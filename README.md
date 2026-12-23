@@ -1,5 +1,28 @@
-# 👋 Hi, I'm Aaron:
-I am currently studying programming and working night shifts in the security field at private office facilities.<br>I am highly interested in collaborating on real-world projects, learning from other developers, and exploring opportunities at companies where I can continue growing as a programmer.<br><br>I adapt quickly, learn by doing, and place strong value on well-structured code and good development practices.<br>Feel free to ask me anything — I am always open to discussion and continuous improvement.<br><br>☕ Fun fact<br><br>I work at night and code during the day — coffee is basically part of my tech stack.
+# Hi, I'm Aaron 👋
+
+By night, I'm a security guard in Barcelona: access control, CCTV, alarms and incident reports.
+By day, I'm working on doing the same job for systems and networks.
+
+I'm finishing a vocational degree in IT systems and networks (SMR) and training in defensive and offensive security, with a SOC or IAM role as my next step.
+
+### 🔧 What I build
+Mostly tools that fix things that annoy me. I like them small, fast and nice to look at.
+
+- **xiaomi-china-rom-global-ready**: Bash + ADB kit to adapt Chinese-ROM Xiaomi phones, no root needed
+- **Browser extensions**: ad and tracker blocking for YouTube and Twitch, plus a custom dark mode engine
+
+### 📚 Currently
+- Preparing for CompTIA Security+ and eJPTv2
+- Practising in my home lab with Kali, Nmap, Burp Suite and Wireshark
+- Certified in Microsoft AZ-900 and AI-900
+
+### 🧰 Tech
+Python · Bash · JavaScript · SQL · Linux · Windows · Git
+
+### ☕ Fun fact
+I guard buildings at night and study how to break into systems (legally) during the day. Coffee handles the shift change.
+
+Always happy to talk security, share ideas or collaborate on a project.
 
 
 ## 🌐 Socials:
