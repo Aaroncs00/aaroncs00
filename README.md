@@ -16,11 +16,8 @@ Mostly tools that fix things that annoy me. I like them small, fast and nice to 
 - Practising in my home lab with Kali, Nmap, Burp Suite and Wireshark
 - Certified in Microsoft AZ-900 and AI-900
 
-### 🧰 Tech
-Python · Bash · JavaScript · SQL · Linux · Windows · Git
-
 ### ☕ Fun fact
-I guard buildings at night and study how to break into systems (legally) during the day. Coffee handles the shift change.
+I guard buildings at night and study how to break into systems (legally 😝) during the day. Coffee handles the shift change.
 
 Always happy to talk security, share ideas or collaborate on a project.
 
